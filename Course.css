@@ -1,0 +1,91 @@
+.Body5{
+    background-color:#0f172a;
+    margin: 0%;
+    padding: 0%;
+}
+
+.course-section{
+  padding:80px 0;
+}
+
+.course-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+
+.course-card{
+  width:300px;
+  padding:30px;
+  text-align:center;
+  background:#fff;
+  border-radius:10px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.icon{
+  font-size:40px;
+  margin-bottom:15px;
+}
+
+.ca1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    gap: 5rem;
+    padding-bottom: 15%;
+    padding-top: 10%;
+}
+
+.car1{
+     margin-top: 10%;
+     margin-left: 2%;
+     padding: 2%;
+    border-radius: 5px;
+    background-color: rgb(255, 238, 236);
+     filter:brightness(100%);
+   
+    
+}
+
+.car1:hover{
+    box-shadow: 2px 2px 6px 10px rgb(146, 146, 146) ;
+    transition: 0.6s;
+}
+
+.car2{
+     margin-top: 10%;
+    padding: 2%;
+     border-radius: 5px;
+    background-color: rgb(255, 238, 236);
+}
+.car2:hover{
+    box-shadow: 2px 2px 6px 10px rgb(146, 146, 146) ;
+    transition: 0.6s;
+}
+
+
+.car3{
+    margin-top: 10%;
+   margin-right: 2%;
+   padding: 2%;
+    border-radius: 5px;
+    background-color: rgb(255, 238, 236);
+}
+.car3:hover{
+    box-shadow: 2px 2px 6px 10px rgb(146, 146, 146) ;
+    transition: 0.6s;
+}
+
+@media (max-width: 992px){
+  .ca1{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .car1,
+  .car2,
+  .car3{
+    width: 45%;
+  }
+}

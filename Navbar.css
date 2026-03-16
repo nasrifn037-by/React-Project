@@ -1,0 +1,67 @@
+/* Navbar.css */
+.Body{
+  margin: 0%;
+  padding: 0%;
+   overflow: hidden;
+} 
+
+
+.navbar {
+position: fixed;
+  display: flex;
+  z-index: 1;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 0%;
+ padding-right: 5%;
+ padding-left: 2%;
+  background-color: rgba(0, 0, 0, 0.321); 
+  width: 100%;
+ padding: 2%;
+
+
+}
+
+.navbar-logo {
+  color: #ffffff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.navbar-links {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  
+}
+
+
+.navbar-links li a {
+  color: #ffffff; /* make links visible */
+  text-decoration: none;
+  font-size: 16px;
+  font-size: 20px;
+  
+}
+
+.navbar-links li :hover{
+  text-decoration: underline blue;
+ background-color: rgba(0, 0, 255, 0.292);
+ border-radius: 5px;
+
+  
+  
+}
+
+@media screen and (max-width:500px){
+
+.Body{
+  margin: 0%;
+  padding: 0%;
+   overflow: hidden;
+} 
+
+
+}

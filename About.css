@@ -1,0 +1,45 @@
+.body2{
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+}
+
+
+.con1{
+    background: url("./Images/Navi5.jpg") center/cover no-repeat;
+  height: 50vh;
+  filter: brightness(80%);
+  color: white;
+}
+.con2{
+    padding-top: 10%;
+    padding-left: 45%;
+}
+.con3{
+    justify-content: center;
+    text-align: center;
+    padding-top: 5%;
+}
+.he{
+    padding-top: 5%;
+}
+
+/* Mobile Screen */
+@media screen and (max-width:500px){
+
+.body2{
+    margin: 0%;
+    padding: 0%;
+    overflow: hidden;
+}
+
+.con2{
+    padding-top: 20%;
+    padding-left: 35%;
+    color: black;
+}
+.con3{
+   padding-top: 10%;
+}
+
+}
